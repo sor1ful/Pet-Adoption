@@ -1,11 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pet Lover</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.24/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
 </head>
+
 <body>
+    <header>
+            <nav class="w-11/12 mx-auto flex justify-between items-center py-3 border-b">
+                <!-- Left: Logo -->
+                <div class="flex items-center">
+                    <img src="assets/logo.webp" alt="">
+                    <a class="btn btn-ghost text-xl">daisyUI</a>
+                </div>
+
+                <!-- Middle: Buttons -->
+                <div class="flex items-center gap-4">
+                    <button class="btn glass">Home</button>
+                    <button class="btn glass">Blog</button>
+                    <button class="btn glass">Contact</button>
+                </div>
+
+                <!-- Right: Avatar -->
+                <div class="flex items-center">
+
+
+                    <div class="w-8 rounded-full  btn-circle py-2 border-b  border-blue-500">
+                        <button>
+
+
+                            <img alt="Tailwind CSS Navbar component" src="assets/icon.png" />
+                        </button>
+
+                    </div>
+
+
+                </div>
+            </nav>
+
+
+    </header>
+
+    <!-- banner part start -->
+
+
+   <div class="banner flex flex-col items-center justify-center text-center p-4">
+    <h4 class="text-lg font-semibold py-1">Bringing Families Together</h4>
+    <h1 class="text-3xl font-bold mt-2 py-1">Your Path to Adoption<br> Starts Here</h1>
+    <p class="mt-4 max-w-xl py-1">
+        Its a long established fact that a reader will be distracted by the readable content of a 
+        page when looking at its layout. The point of using lorem ipsum it has a.
+    </p>
+    <button class="btn btn-active btn-primary mt-4">View More</button>
+    <img class="py-3" src="assets/pet.webp" alt="">
+</div>
+
+
+
+<!-- Adpot section -->
+
+<!-- all category pet fetching for creating button -->
+
+<div>
+    <div class="flex flex-col items-center justify-center text-center p-4">
+<h1 class="font-bold">Adopt Your Best friend</h1>
+        <p class="mt-4 max-w-xl py-1">
+        Its a long established fact that a reader will be distracted by the readable content of a 
+        page when looking at its layout. The point of using lorem ipsum it has a.
+        </p>
+    </div>     
+
+<section id="categories" class="flex justify-evenly w-11/12 mx-auto">   
+
+</section>
+</div>
+
+<section class="flex w-11/12 mx-auto mt-5 justify-between">
+    <h1 class="font-bold">Best Deal For You</h1>
+    <button class="btn bg-green-300">Sort by price</button>
+
+</section>
+<!-- here another div create for fetching all data of pet -->
+<section class="flex w-11/12 mx-auto py-10 gap-4">
+<section id="allPets" class="w-9/12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+
     
+</section>
+<section id="sortPet" class="w-3/12 grid grid-cols-1 bg-base-300 rounded-xl">    
+</section>
+
+</section>
+
+<footer class="w-11/12 mx-auto">
+    <footer class="footer bg-neutral text-neutral-content p-10 rounded-xl">
+  <nav>
+    <h6 class="footer-title">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Company</h6>
+    <a class="link link-hover">About us</a>
+    <a class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+</footer>
+</footer>
+
+
+
+    <!-- here linking script files -->
+    <script src="Script/pet.js"></script>
 </body>
+
 </html>
